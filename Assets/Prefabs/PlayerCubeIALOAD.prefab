@@ -155,7 +155,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GameScripts::ArturoAI
   stepDistance: 1
-  slideVelocity: 15
+  slideVelocity: 10
   wallLayer:
     serializedVersion: 2
     m_Bits: 8
