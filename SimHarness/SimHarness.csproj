@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <!-- Compila los MISMOS archivos C# puros que usa Unity: lo que se valida
+       aqui es exactamente lo que corre en el juego. -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\Assets\Scripts\Brain.cs" />
+    <Compile Include="..\Assets\Scripts\MazeGeneratorLogic.cs" />
+    <Compile Include="..\Assets\Scripts\Sim\SimMaze.cs" />
+    <Compile Include="..\Assets\Scripts\Sim\MazeEpisode.cs" />
+    <Compile Include="..\Assets\Scripts\Sim\EvolutionEngine.cs" />
+  </ItemGroup>
+
+</Project>

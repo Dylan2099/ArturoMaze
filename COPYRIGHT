@@ -1,0 +1,13 @@
+ArturoMaze — Copyright Notice
+============================
+
+Autor:     Dylan Saenz
+Email:     dnsaenzc@gmail.com
+Ano:       2026
+Licencia:  Todos los derechos reservados (ver LICENSE)
+
+Este repositorio contiene codigo fuente, assets de Unity, documentacion tecnica
+y resultados de experimentos de neuroevolucion para resolver laberintos
+procedurales. Todo el material es propiedad intelectual del autor salvo
+componentes de terceros indicados en Packages/manifest.json (Unity Engine,
+TextMesh Pro, etc.).
